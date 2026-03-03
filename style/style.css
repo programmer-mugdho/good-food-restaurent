@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* font-family: "Work Sans" */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Work Sans';
+}
+#hero{
+    background: linear-gradient(0deg, rgb(16,16,16) -19.5%, rgba(16,16,16,0) 100%), url("../assets/hero-bg.png");
+    height: 776px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#hero .hero-content{
+    width: 818px;
+    margin: 0 auto;
+}
+.follow, #hero .hero-content .subtitle{
+    font-size: 25px;
+    color: #FFFFFF;
+    line-height: 38px;
+    text-align: center;
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+#hero .hero-content .title{
+    font-size: 51px;
+    color: #FFFFFF;
+    text-align: center;
+    font-weight: 700;
+    line-height: 64px;
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+#hero .hero-content .description{
+    font-size: 14px;
+    color: #FFFFFF;
+    text-align: center;
+    font-weight: 500;
+    line-height: 22px;
+    opacity: 0.7;
+}
+.btn-container{
+    text-align: center;
+}
+.btn {
+    padding: 16px 25px;
+    background-color: #52C303;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+}
+
+#card-box{
+    max-width: 1056px;
+    margin: 133px auto;
+    color: #101010;
+}
+
+.about-title, #card-box .title{
+    font-size: 38px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 51px;
+    width: 552px;
+    margin: 0 auto;
+    margin-bottom: 38px;
+}
+.about-text, #card-box .subtitle{
+    opacity: 0.6;
+    text-align: center;
+    font-weight: 500;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+.card{
+    width: 339px;
+    border-radius: 12px;
+    text-align: center;
+}
+.card img{
+    margin-bottom: 25px;
+    width: 100%;
+}
+.card span{
+    font-weight: 600;
+    font-size: 19px;
+    margin: 0 auto;
+    padding: 11px 25px;
+    background: rgba(82, 195, 3, 0.15) ;
+    display: inline-block;
+}
+.card-container h1{
+    margin: 19px 0px;
+    font-size: 32px;
+    font-weight: 600;
+}
+.card .text {
+    font-size: 14px;
+    opacity: 0.7;
+    font-weight: 500;
+    margin-bottom: 26px;
+    line-height: 22px;
+}
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#about {
+    display: flex;
+    max-height: 536px;
+}
+.about-img{
+    width: 50%;
+}
+.about-img img{
+    width: 100%;
+    max-height: 536px;
+}
+.about-content{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about-container1{
+    width: 664px;
+    /* margin: 0 auto; */
+}
+.about-container2{
+    width: 100%;
+}
+.about-title{
+    width: 650px;
+    margin-bottom: 19px;
+}
+.follow{
+    color: #101010;
+    opacity: 0.7;
+    border: 1px solid rgba(16,16,16,0.2);
+    border-left: none;
+    border-right: none;
+    width: 100%;
+    padding: 24px 0;
+    margin: 26px 0;
+}
+.socials{
+    width: 208px;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+.socials img{
+    cursor: pointer;
+    height: 100%;
+}
+#social{
+    height: 536px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url('../assets/social-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
